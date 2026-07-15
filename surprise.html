@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#ff7fa8" />
+  <meta name="description" content="Halaman kejutan interaktif Sweet 19." />
+  <title>Secret Surprise — Sweet 19</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="surprise.css" />
+  <script src="surprise.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Navigasi utama">
+      <a class="brand" href="index.html"><span class="brand-mark">♡</span><span>Sweet 19</span></a>
+      <button class="nav-toggle" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="main-menu"><span></span><span></span><span></span></button>
+      <div class="nav-menu" id="main-menu">
+        <a class="nav-link" href="index.html">Beranda</a>
+        <a class="nav-link" href="galery.html">Galeri</a>
+        <a class="nav-link active" href="surprise.html">Kejutan</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="surprise-hero container">
+      <div class="hero-copy">
+        <p class="eyebrow">One last little thing</p>
+        <h1>Ready for your<br /><em>birthday surprise?</em></h1>
+        <p>Ketuk kotaknya. Ada pesan khusus yang cuma muncul setelah hadiah dibuka.</p>
+        <button class="open-gift-button" type="button" data-open-gift>
+          <span>Buka hadiahnya</span>
+          <span aria-hidden="true">✦</span>
+        </button>
+      </div>
+
+      <button class="gift-stage" type="button" aria-label="Buka kotak hadiah" data-open-gift>
+        <span class="gift-sparkle sparkle-a" aria-hidden="true">✦</span>
+        <span class="gift-sparkle sparkle-b" aria-hidden="true">♡</span>
+        <span class="gift-box" aria-hidden="true">
+          <span class="gift-lid"><span class="gift-bow left"></span><span class="gift-bow right"></span></span>
+          <span class="gift-base"><span class="gift-ribbon"></span></span>
+        </span>
+        <span class="tap-hint">tap me!</span>
+      </button>
+    </section>
+
+    <section class="wish-section container" aria-labelledby="wish-title">
+      <div class="section-heading">
+        <p class="eyebrow">Pick one whenever you need it</p>
+        <h2 id="wish-title">A tiny wish jar for you</h2>
+        <p>Pilih kapsul mana pun. Setiap kapsul menyimpan pesan berbeda.</p>
+      </div>
+
+      <div class="wish-layout">
+        <div class="wish-jar" aria-hidden="true">
+          <span class="jar-lid"></span>
+          <span class="jar-glass">
+            <i style="--x: 24%; --y: 22%; --r: -12deg; --c: #ffc8da"></i>
+            <i style="--x: 56%; --y: 19%; --r: 8deg; --c: #ffe8a3"></i>
+            <i style="--x: 36%; --y: 43%; --r: 15deg; --c: #dcd4ff"></i>
+            <i style="--x: 65%; --y: 48%; --r: -7deg; --c: #cdeee3"></i>
+            <i style="--x: 22%; --y: 67%; --r: 10deg; --c: #ffe8a3"></i>
+            <i style="--x: 53%; --y: 70%; --r: -10deg; --c: #ffc8da"></i>
+          </span>
+          <span class="jar-label">19 wishes<br />for you ♡</span>
+        </div>
+
+        <div class="wish-buttons" id="wish-buttons"></div>
+      </div>
+    </section>
+
+    <section class="future-section container" aria-labelledby="future-title">
+      <div class="future-card">
+        <div>
+          <p class="eyebrow">For your next chapter</p>
+          <h2 id="future-title">19th-year bucket list</h2>
+          <p>Checklist kecil untuk membuat umur 19 terasa lebih seru. Pilihanmu akan tersimpan di browser.</p>
+        </div>
+        <div class="bucket-list" id="bucket-list"></div>
+        <button class="reset-button" type="button" data-reset-list>Reset checklist</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <a href="galery.html">← Kembali ke galeri</a>
+      <p>May nineteen be your softest, bravest year.</p>
+      <a href="index.html">Beranda →</a>
+    </div>
+  </footer>
+
+  <div class="message-modal" id="message-modal" role="dialog" aria-modal="true" aria-labelledby="message-title" hidden>
+    <div class="modal-backdrop" data-close-message></div>
+    <article class="message-card">
+      <button class="modal-close" type="button" aria-label="Tutup pesan" data-close-message>×</button>
+      <div class="message-icon" id="message-icon" aria-hidden="true">♡</div>
+      <p class="eyebrow" id="message-kicker">A little note</p>
+      <h2 id="message-title">Judul pesan</h2>
+      <p id="message-copy"></p>
+      <button class="modal-action" type="button" data-close-message>Simpan di hati ♡</button>
+    </article>
+  </div>
+
+  <div class="confetti-layer" aria-hidden="true"></div>
+</body>
+</html>

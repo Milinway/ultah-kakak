@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1250" viewBox="0 0 1000 1250">
+<defs><linearGradient id="hero" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffc8da"/><stop offset="1" stop-color="#ffe8a3"/></linearGradient></defs>
+<rect width="1000" height="1250" fill="url(#hero)"/>
+<circle cx="180" cy="180" r="130" fill="#fff" opacity=".35"/><circle cx="850" cy="1040" r="210" fill="#fff" opacity=".25"/>
+<rect x="120" y="150" width="760" height="900" rx="70" fill="#fff" opacity=".82"/>
+<circle cx="500" cy="500" r="210" fill="#ffe8f0"/>
+<path d="M390 490 C430 400 570 400 610 490 C655 590 550 655 500 705 C450 655 345 590 390 490Z" fill="#f45f91"/>
+<text x="500" y="910" text-anchor="middle" font-family="Arial, sans-serif" font-size="52" font-weight="700" fill="#5c4050">FOTO KAKAK</text>
+<text x="500" y="968" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#5c4050" opacity=".68">Ganti file ini dengan foto utama</text>
+</svg>

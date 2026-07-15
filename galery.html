@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#ff7fa8" />
+  <meta name="description" content="Galeri kenangan Sweet 19." />
+  <title>Memory Gallery — Sweet 19</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="galery.css" />
+  <script src="galeri.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Navigasi utama">
+      <a class="brand" href="index.html"><span class="brand-mark">♡</span><span>Sweet 19</span></a>
+      <button class="nav-toggle" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="main-menu"><span></span><span></span><span></span></button>
+      <div class="nav-menu" id="main-menu">
+        <a class="nav-link" href="index.html">Beranda</a>
+        <a class="nav-link active" href="galery.html">Galeri</a>
+        <a class="nav-link" href="surprise.html">Kejutan</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="gallery-hero container">
+      <div class="hero-copy">
+        <p class="eyebrow">ya kita kan dulu jarang photo ya makanya kubuat ini</p>
+        <h1>Memory<br /><em>Gallery</em></h1>
+        <p>
+          Pilih mode <strong>Gambar</strong> untuk menjelajahi album foto atau mode
+          <strong>Caption</strong> untuk membaca cerita dan ucapan di balik setiap kenangan.
+        </p>
+      </div>
+      <div class="hero-collage" aria-hidden="true">
+        <img src="assets/photos/img2.webp" alt="" />
+        <img src="assets/photos/img17.webp" alt="" />
+        <span> memories<br />& counting</span>
+      </div>
+    </section>
+
+    <section class="gallery-section container" aria-labelledby="gallery-title">
+      <div class="gallery-toolbar">
+        <div>
+          <p class="eyebrow">Choose your view</p>
+          <h2 id="gallery-title">Album kenangan kita</h2>
+        </div>
+
+        <div class="view-switcher" role="tablist" aria-label="Mode galeri">
+          <button class="view-button active" type="button" role="tab" aria-selected="true" data-view="image">
+            <span aria-hidden="true">▧</span> Gambar
+          </button>
+          <button class="view-button" type="button" role="tab" aria-selected="false" data-view="caption">
+            <span aria-hidden="true">✎</span> Caption
+          </button>
+        </div>
+      </div>
+
+      <div class="gallery-grid" id="gallery-grid" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <a href="index.html">← Kembali ke beranda</a>
+      <p>Every photo keeps a little piece of us.</p>
+      <a href="surprise.html">Lanjut ke kejutan →</a>
+    </div>
+  </footer>
+
+  <div class="album-modal" id="album-modal" role="dialog" aria-modal="true" aria-labelledby="album-title" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <section class="album-dialog">
+      <button class="modal-close" type="button" aria-label="Tutup album" data-close-modal>×</button>
+      <div class="album-layout">
+        <div class="album-viewer">
+          <button class="viewer-nav prev" type="button" aria-label="Foto sebelumnya" data-prev>‹</button>
+          <img id="album-main-image" src="" alt="" />
+          <button class="viewer-nav next" type="button" aria-label="Foto selanjutnya" data-next>›</button>
+          <div class="image-counter" id="image-counter">1 / 1</div>
+        </div>
+        <div class="album-info">
+          <p class="eyebrow" id="album-kicker">Album</p>
+          <h2 id="album-title">Judul album</h2>
+          <p id="album-caption"></p>
+          <div class="thumbnail-list" id="thumbnail-list"></div>
+        </div>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
